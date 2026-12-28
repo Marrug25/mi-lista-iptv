@@ -1,34 +1,56 @@
+
 #EXTM3U
 
-#EXTINF:-1,AXN
+# 📡 CANALES DE AIRE
+
+#EXTINF:-1 tvg-id="ELTRECE" tvg-name="CANAL 13" tvg-logo="URL_LOGO_CANAL13" group-title="CANALES DE AIRE",CANAL 13
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+
+#EXTINF:-1 tvg-id="CANAL26" tvg-name="CANAL 26" tvg-logo="URL_LOGO_CANAL26" group-title="CANALES DE AIRE",CANAL 26
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+
+# 🎬 PELÍCULAS Y SERIES
+
+#EXTINF:-1 tvg-id="AXN" tvg-name="AXN" tvg-logo="URL_LOGO_AXN" group-title="PELÍCULAS Y SERIES",AXN
 http://190.121.140.222:8081/AXN/index.m3u8
 
-#EXTINF:-1,FX
+#EXTINF:-1 tvg-id="FX" tvg-name="FX" tvg-logo="URL_LOGO_FX" group-title="PELÍCULAS Y SERIES",FX
 http://190.93.224.42/FX/index.m3u8
-
-#EXTINF:-1,HISTORY CHANNEL
-http://190.93.224.42/HISTORY/index.m3u8
-
-#EXTINF:-1,HOLA TV
-https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
-
-#EXTINF:-1,PUNTA DEL ESTE
-https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SPACE" tvg-name="SPACE" tvg-logo="URL_LOGO_SPACE" group-title="PELÍCULAS Y SERIES",SPACE
 http://190.121.140.222:8081/SPACE/index.m3u8
 
-#EXTINF:-1 tvg-id="CANAL4UY" tvg-name="CANAL 4 URUGUAY" tvg-logo="URL_LOGO_CANAL4" group-title="URUGUAY",CANAL 4 URUGUAY
-http://186.33.57.100:8000/play/a2s8/index.m3u8
+#EXTINF:-1 tvg-id="STARCHANNEL" tvg-name="STAR CHANNEL" tvg-logo="URL_LOGO_STAR" group-title="PELÍCULAS Y SERIES",STAR CHANNEL
+https://cloud.tvomix.com/URBANMIX/index.m3u8
 
-#EXTINF:-1 tvg-id="CANAL26" tvg-name="CANAL 26" tvg-logo="URL_LOGO_CANAL26" group-title="NOTICIAS",CANAL 26
-https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+# 📚 DOCUMENTALES
+
+#EXTINF:-1 tvg-id="HISTORY" tvg-name="HISTORY CHANNEL" tvg-logo="URL_LOGO_HISTORY" group-title="DOCUMENTALES",HISTORY CHANNEL
+http://190.93.224.42/HISTORY/index.m3u8
+
+# 🌎 ENTRETENIMIENTO
+
+#EXTINF:-1 tvg-id="HOLATV" tvg-name="HOLA TV" tvg-logo="URL_LOGO_HOLA" group-title="ENTRETENIMIENTO",HOLA TV
+https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TELEMAX" tvg-name="TELEMAX" tvg-logo="URL_LOGO_TELEMAX" group-title="ENTRETENIMIENTO",TELEMAX
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 
-#EXTINF:-1 tvg-id="ELTRECE" tvg-name="CANAL 13" tvg-logo="URL_LOGO_CANAL13" group-title="TELEVISIÓN ARGENTINA",CANAL 13
-https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+# 🇦🇷 ARGENTINA
 
-#EXTINF:-1 tvg-id="NEOTV" tvg-name="NEO TV" tvg-logo="URL_LOGO_NEO" group-title="TELEVISIÓN ARGENTINA",NEO TV
+#EXTINF:-1 tvg-id="NEOTV" tvg-name="NEO TV" tvg-logo="URL_LOGO_NEO" group-title="ARGENTINA",NEO TV
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+
+# 🇺🇾 URUGUAY
+
+#EXTINF:-1 tvg-id="CANAL4UY" tvg-name="CANAL 4 URUGUAY" tvg-logo="URL_LOGO_CANAL4" group-title="URUGUAY",CANAL 4 URUGUAY
+http://186.33.57.100:8000/play/a2s8/index.m3u8
+
+#EXTINF:-1 tvg-id="PUNTADELESTE" tvg-name="PUNTA DEL ESTE" tvg-logo="URL_LOGO_PUNTA" group-title="URUGUAY",PUNTA DEL ESTE
+https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
+
+# 📍 CANALES REGIONALES
+
+#EXTINF:-1 tvg-id="CANAL3PINAMAR" tvg-name="CANAL 3 PINAMAR" tvg-logo="URL_LOGO_CANAL3PINAMAR" group-title="CANALES REGIONALES",CANAL 3 PINAMAR
+http://intelincloud01.com.ar/hls/cn3/index.m3u8
+
