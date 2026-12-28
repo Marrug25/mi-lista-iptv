@@ -1,7 +1,7 @@
 #EXTM3U
 
 # 🎬 PELÍCULAS
-#EXTINF:-1 group-title="🎬 PELÍCULAS",SPACE
+#EXTINF:-1 tvg-logo="https://www.tvlogo.org/argentina/space-ar.png" group-title="🎬 PELÍCULAS",SPACE
 http://190.121.140.222:8081/SPACE/index.m3u8
 
 # 📺 SERIES
