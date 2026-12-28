@@ -20,9 +20,6 @@ http://190.93.224.42/FX/index.m3u8
 #EXTINF:-1 tvg-id="SPACE" tvg-name="SPACE" tvg-logo="URL_LOGO_SPACE" group-title="PELÍCULAS Y SERIES",SPACE
 http://190.121.140.222:8081/SPACE/index.m3u8
 
-#EXTINF:-1 tvg-id="STARCHANNEL" tvg-name="STAR CHANNEL" tvg-logo="URL_LOGO_STAR" group-title="PELÍCULAS Y SERIES",STAR CHANNEL
-https://cloud.tvomix.com/URBANMIX/index.m3u8
-
 # 📚 DOCUMENTALES
 
 #EXTINF:-1 tvg-id="HISTORY" tvg-name="HISTORY CHANNEL" tvg-logo="URL_LOGO_HISTORY" group-title="DOCUMENTALES",HISTORY CHANNEL
