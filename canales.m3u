@@ -30,8 +30,5 @@ https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 tvg-id="ELTRECE" tvg-name="CANAL 13" tvg-logo="URL_LOGO_CANAL13" group-title="TELEVISIÓN ARGENTINA",CANAL 13
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 
-#EXTINF:-1 tvg-id="STARCHANNEL" tvg-name="STAR CHANNEL" tvg-logo="URL_LOGO_STAR" group-title="PELÍCULAS Y SERIES",STAR CHANNEL
-https://cloud.tvomix.com/URBANMIX/index.m3u8
-
 #EXTINF:-1 tvg-id="NEOTV" tvg-name="NEO TV" tvg-logo="URL_LOGO_NEO" group-title="TELEVISIÓN ARGENTINA",NEO TV
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
