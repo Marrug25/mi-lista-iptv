@@ -7,27 +7,34 @@ http://190.121.140.222:8081/SPACE/index.m3u8
 # 📺 SERIES
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="📺 SERIES",AXN
 http://190.121.140.222:8081/AXN/index.m3u8
-#EXTINF:-1 group-title="📺 SERIES",FX
+
+#EXTINF:-1 tvg-logo="https://www.tvlogo.org/argentina/fx-ar.png" group-title="📺 SERIES",FX
 http://190.93.224.42/FX/index.m3u8
-#EXTINF:-1 group-title="📺 SERIES",TNT NOVELAS
+
+#EXTINF:-1 tvg-logo="https://cdn.iptvboss.pro/logos/Uruguay/TNTNOVELAS.uy.png" group-title="📺 SERIES",TNT NOVELAS
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
 
 # 🎭 ENTRETENIMIENTO
-#EXTINF:-1 group-title="🎭 ENTRETENIMIENTO",HISTORY CHANNEL
+#EXTINF:-1 tvg-logo="https://www.tvlogo.org/argentina/history-channel-ar.png" group-title="🎭 ENTRETENIMIENTO",HISTORY CHANNEL
 http://190.93.224.42/HISTORY/index.m3u8
-#EXTINF:-1 group-title="🎭 ENTRETENIMIENTO",HOLA TV
+
+#EXTINF:-1 tvg-logo="https://www.tvlogo.org/argentina/hola-tv-ar.png" group-title="🎭 ENTRETENIMIENTO",HOLA TV
 https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
-#EXTINF:-1 group-title="🎭 ENTRETENIMIENTO",CANAL 13
+
+#EXTINF:-1 tvg-logo="https://www.tvlogo.org/argentina/eltrece-ar.png" group-title="🎭 ENTRETENIMIENTO",CANAL 13
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
-#EXTINF:-1 group-title="🎭 ENTRETENIMIENTO",GOURMET
+
+#EXTINF:-1 tvg-logo="https://www.tvlogo.org/argentina/el-gourmet-ar.png" group-title="🎭 ENTRETENIMIENTO",GOURMET
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
+
 #EXTINF:-1 group-title="🎭 ENTRETENIMIENTO",PRIDE TV
 https://stream.pridetvlatam.cl/iptv/channel/2.m3u8?mode=segmenter&PlaylistM3UCL
-#EXTINF:-1 group-title="🎭 ENTRETENIMIENTO",NET
+
+#EXTINF:-1 tvg-logo="https://www.tvlogo.org/argentina/net-tv-ar.png" group-title="🎭 ENTRETENIMIENTO",NET
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 
 # 📰 NOTICIAS
-#EXTINF:-1 group-title="📰 NOTICIAS",CANAL 26
+#EXTINF:-1 tvg-logo="https://www.tvlogo.org/argentina/canal-26-ar.png" group-title="📰 NOTICIAS",CANAL 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 
 # 🎵 MÚSICA
@@ -35,16 +42,19 @@ https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8?PlaylistM3UCL
 
 # 📍 REGIONALES
-#EXTINF:-1 group-title="📍 REGIONALES",TELEMAX
+#EXTINF:-1 tvg-logo="https://www.tvlogo.org/argentina/telemax-ar.png" group-title="📍 REGIONALES",TELEMAX
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+
 #EXTINF:-1 group-title="📍 REGIONALES",NEO TV
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+
 #EXTINF:-1 group-title="📍 REGIONALES",CANAL 3 PINAMAR
 http://intelincloud01.com.ar/hls/cn3/index.m3u8
 
 # 🇺🇾 URUGUAY
 #EXTINF:-1 group-title="🇺🇾 URUGUAY",PUNTA DEL ESTE
 https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
-#EXTINF:-1 group-title="🇺🇾 URUGUAY",CANAL 4 URUGUAY
+
+#EXTINF:-1 tvg-logo="https://cdn.iptvboss.pro/logos/Uruguay/CANAL4.uy.png" group-title="🇺🇾 URUGUAY",CANAL 4 URUGUAY
 http://186.33.57.100:8000/play/a2s8/index.m3u8
 
