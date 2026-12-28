@@ -5,7 +5,7 @@
 http://190.121.140.222:8081/SPACE/index.m3u8
 
 # 📺 SERIES
-#EXTINF:-1 tvg-logo="URL_DIRECTA_DEL_LOGO" group-title="📺 SERIES",AXN
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="📺 SERIES",AXN
 http://190.121.140.222:8081/AXN/index.m3u8
 #EXTINF:-1 group-title="📺 SERIES",FX
 http://190.93.224.42/FX/index.m3u8
