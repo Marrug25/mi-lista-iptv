@@ -11,7 +11,7 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTYCSPORTS_
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 group-title="📰 NOTICIAS",DW ESPAÑOL
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CDWESPANOL_
-#EXTINF:-1 group-title="📰 NOTICIAS",TODO NOTICIAS
+#EXTINF:-1 tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/tn-todo-noticias-ar.png" group-title="📰 NOTICIAS",TODO NOTICIAS
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTNTODONOTI
 #EXTINF:-1 group-title="📰 NOTICIAS",24H ESPAÑA
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTVE24H____
@@ -89,7 +89,7 @@ https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 
 # 🌎 INTERNACIONALES
-#EXTINF:-1 group-title="🌎 INTERNACIONALES",TV GLOBO BRASIL
+#EXTINF:-1 tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png" group-title="🌎 INTERNACIONALES",TV GLOBO BRASIL
 http://79.127.238.228:14173
 #EXTINF:-1 group-title="🌎 INTERNACIONALES",TELEMUNDO
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__39.1TELEMUNDOD
