@@ -54,8 +54,6 @@ https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://www.tvlogo.org/argentina/telemax-ar.png" group-title="📍 REGIONALES",TELEMAX
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 group-title="📍 REGIONALES",NEO TV
-https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IABFaH1.png" group-title="📍 REGIONALES",CANAL 3 PINAMAR
 http://intelincloud01.com.ar/hls/cn3/index.m3u8
 #EXTINF:-1 group-title="📍 REGIONALES",BAYRES TV
 https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
@@ -70,11 +68,6 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-logo="https://www.tvlogo.org/argentina/telefe-ar.png" group-title="🇦🇷 ARGENTINA",TELEFE
 http://200.115.120.1:8000/play/ca016/index.m3u8
 
-# 🇺🇾 URUGUAY
-#EXTINF:-1 group-title="🇺🇾 URUGUAY",PUNTA DEL ESTE
-https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Canal4_uy.png" group-title="🇺🇾 URUGUAY",CANAL 4 URUGUAY
-http://186.33.57.100:8000/play/a2s8/index.m3u8
 
 # 🌎 INTERNACIONALES
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/TV_Globo_logo_(April_2025).png" group-title="🌎 INTERNACIONALES",TV GLOBO BRASIL
