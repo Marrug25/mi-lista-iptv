@@ -54,7 +54,7 @@ https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://www.tvlogo.org/argentina/telemax-ar.png" group-title="📍 REGIONALES",TELEMAX
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 group-title="📍 REGIONALES",NEO TV
-http://intelincloud01.com.ar/hls/cn3/index.m3u8
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 #EXTINF:-1 group-title="📍 REGIONALES",BAYRES TV
 https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
 #EXTINF:-1 group-title="📍 REGIONALES",CANAL 2 MAR DEL PLATA
