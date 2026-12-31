@@ -9,17 +9,17 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTYCSPORTS_
 # 📰 NOTICIAS
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/canal-26-ar.png" group-title="📰 NOTICIAS",CANAL 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
-#EXTINF:-1 group-title="📰 NOTICIAS",DW ESPAÑOL
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/dw-int.png" group-title="📰 NOTICIAS",DW ESPAÑOL
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CDWESPANOL_
-#EXTINF:-1 tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/tn-todo-noticias-ar.png" group-title="📰 NOTICIAS",TODO NOTICIAS
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tn-todo-noticias-ar.png" group-title="📰 NOTICIAS",TODO NOTICIAS
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTNTODONOTI
-#EXTINF:-1 group-title="📰 NOTICIAS",24H ESPAÑA
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZKR2jKr.png" group-title="📰 NOTICIAS",24H ESPAÑA
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTVE24H____
-#EXTINF:-1 group-title="📰 NOTICIAS",RT
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/russia-today-int.png" group-title="📰 NOTICIAS",RT
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__25.5RT________
-#EXTINF:-1 group-title="📰 NOTICIAS",+PERFIL
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/Gemini_Generated_Image_dd24fe0d69f3c917.png" group-title="📰 NOTICIAS",+PERFIL
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__25.6CANAL-E___
-#EXTINF:-1 tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/a24-ar.png" group-title="📰 NOTICIAS",A24
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/a24-ar.png" group-title="📰 NOTICIAS",A24
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__36.3A24_______
 
 # 🎵 MÚSICA
