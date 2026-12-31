@@ -23,9 +23,9 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__25.6CANAL-E___
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__36.3A24_______
 
 # 🎵 MÚSICA
-#EXTINF:-1 group-title="🎵 MÚSICA",MUSIC TOP
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/Gemini_Generated_Image_48b7365ee9f0c994.png" group-title="🎵 MÚSICA",MUSIC TOP
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8?PlaylistM3UCL
-#EXTINF:-1 group-title="🎵 MÚSICA",CANAL DE LA MÚSICA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/cm-el-canal-de-la-musica-ar.png" group-title="🎵 MÚSICA",CANAL DE LA MÚSICA
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CCANALDELAM
 
 # 🇦🇷 ARGENTINA
