@@ -29,29 +29,29 @@ https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8?PlaylistM3UCL
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CCANALDELAM
 
 # 🇦🇷 ARGENTINA
-#EXTINF:-1 group-title="🇦🇷 ARGENTINA",AMERICA TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/america-ar.png" group-title="🇦🇷 ARGENTINA",AMERICA TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
-#EXTINF:-1 group-title="🇦🇷 ARGENTINA",CANAL DE LA CIUDAD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/canal-de-la-ciudad-ar.png" group-title="🇦🇷 ARGENTINA",CANAL DE LA CIUDAD
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CCANALDELAC
-#EXTINF:-1 group-title="🇦🇷 ARGENTINA",CANAL 7
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/Nuevo_logo_de_la_Televisi%C3%B3n_P%C3%BAblica_(en_color_y_sin_fondo).png" group-title="🇦🇷 ARGENTINA",CANAL 7
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__23.2LS82TVP___
-#EXTINF:-1 group-title="🇦🇷 ARGENTINA",TELEFE
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" group-title="🇦🇷 ARGENTINA",TELEFE
 http://200.115.120.1:8000/play/ca016/index.m3u8
-#EXTINF:-1 group-title="🇦🇷 ARGENTINA",EL TRECE
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/eltrece-ar.png" group-title="🇦🇷 ARGENTINA",EL TRECE
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
-#EXTINF:-1 group-title="🇦🇷 ARGENTINA",GEN TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qGddRW4.png" group-title="🇦🇷 ARGENTINA",GEN TV
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__15.4GENTV_____
-#EXTINF:-1 group-title="🇦🇷 ARGENTINA",METRO TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/metro-ar.png" group-title="🇦🇷 ARGENTINA",METRO TV
 https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
-#EXTINF:-1 group-title="🇦🇷 ARGENTINA",TELEMAX
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/Telemax_Argentina_(2018).png" group-title="🇦🇷 ARGENTINA",TELEMAX
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
-#EXTINF:-1 group-title="🇦🇷 ARGENTINA",NEO TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/Logo-Neo-Tv-PNG-alta-calidad.png" group-title="🇦🇷 ARGENTINA",NEO TV
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
-#EXTINF:-1 group-title="🇦🇷 ARGENTINA",BAYRES TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/channels4_profile.png" group-title="🇦🇷 ARGENTINA",BAYRES TV
 https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
-#EXTINF:-1 group-title="🇦🇷 ARGENTINA",CANAL 2 MAR DEL PLATA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/images%20(1).png" group-title="🇦🇷 ARGENTINA",CANAL 2 MAR DEL PLATA
 https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
-#EXTINF:-1 group-title="🇦🇷 ARGENTINA",CARAS TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/65e5b81671634.png" group-title="🇦🇷 ARGENTINA",CARAS TV
 https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
 
 # 🎬 PELÍCULAS Y SERIES
