@@ -43,7 +43,7 @@ https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__15.4GENTV_____
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/metro-ar.png" group-title="🇦🇷 ARGENTINA",METRO TV
 https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
-#EXTINF:-1 tvg-logo="https://github.com/Marrug25/mi-lista-iptv/blob/main/Telemax.png" group-title="🇦🇷 ARGENTINA",TELEMAX
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/Telemax.png" group-title="🇦🇷 ARGENTINA",TELEMAX
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/Logo-Neo-Tv-PNG-alta-calidad.png" group-title="🇦🇷 ARGENTINA",NEO TV
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
