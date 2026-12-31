@@ -55,17 +55,17 @@ https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
 https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
 
 # 🎬 PELÍCULAS Y SERIES
-#EXTINF:-1 group-title="🎬 PELÍCULAS Y SERIES",AXN
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/axn-es.png" group-title="🎬 PELÍCULAS Y SERIES",AXN
 http://190.121.140.222:8081/AXN/index.m3u8
-#EXTINF:-1 group-title="🎬 PELÍCULAS Y SERIES",FX
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/fx-gr.png" group-title="🎬 PELÍCULAS Y SERIES",FX
 http://190.93.224.42/FX/index.m3u8
-#EXTINF:-1 group-title="🎬 PELÍCULAS Y SERIES",SPACE
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/space-ar.png" group-title="🎬 PELÍCULAS Y SERIES",SPACE
 http://190.121.140.222:8081/SPACE/index.m3u8
-#EXTINF:-1 group-title="🎬 PELÍCULAS Y SERIES",STUDIO UNIVERSAL
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/studio-universal-ar.png" group-title="🎬 PELÍCULAS Y SERIES",STUDIO UNIVERSAL
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
-#EXTINF:-1 group-title="🎬 PELÍCULAS Y SERIES",STAR CHANNEL
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/star-channel-ar.png" group-title="🎬 PELÍCULAS Y SERIES",STAR CHANNEL
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
-#EXTINF:-1 group-title="🎬 PELÍCULAS Y SERIES",WARNER CHANNEL
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/warner-channel-ar.png" group-title="🎬 PELÍCULAS Y SERIES",WARNER CHANNEL
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
 
 # ✨ ENTRETENIMIENTO
