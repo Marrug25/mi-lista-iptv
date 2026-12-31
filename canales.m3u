@@ -47,7 +47,7 @@ https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/Logo-Neo-Tv-PNG-alta-calidad.png" group-title="🇦🇷 ARGENTINA",NEO TV
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/channels4_profile.png" group-title="🇦🇷 ARGENTINA",BAYRES TV
+#EXTINF:-1 tvg-logo="https://github.com/Marrug25/mi-lista-iptv/blob/main/bayres-tv-removebg-preview.png" group-title="🇦🇷 ARGENTINA",BAYRES TV
 https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/images%20(1).png" group-title="🇦🇷 ARGENTINA",CANAL 2 MAR DEL PLATA
 https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
