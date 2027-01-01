@@ -67,6 +67,12 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/warner-channel-ar.png" group-title="🎬 PELÍCULAS Y SERIES",WARNER CHANNEL
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/amc-es.png" group-title="🎬 PELÍCULAS Y SERIES",AMC EN ESPAÑOL
+https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/AVIREWINDS_NEW.png" group-title="🎬 PELÍCULAS Y SERIES",AVI REWINDS
+http://45.70.201.81:8000/play/a010/index.m3u8
+#EXTINF:-1 tvg-id="AVI.us@SD" tvg-name="AVI" tvg-logo="https://zplay.cl" group-title="🎬 PELÍCULAS Y SERIES",AVI
+http://190.60.41
 
 # ✨ ENTRETENIMIENTO
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/pridetv%20(1).jpg" group-title="✨ ENTRETENIMIENTO",PRIDE TV
@@ -93,3 +99,9 @@ https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 http://79.127.238.228:14173
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/telemundo-us.png" group-title="🌎 INTERNACIONALES",TELEMUNDO
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__39.1TELEMUNDOD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/images%20(2).png" group-title="🌎 INTERNACIONALES",ABC PARAGUAY
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/antena-3-es.png" group-title="🌎 INTERNACIONALES",ANTENA 3 INTERNACIONAL
+http://138.59.177.78:9999/play/a08q/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/images%20(3).png" group-title="🌎 INTERNACIONALES",AUTENTICA TV PARAGUAY
+https://live.obslivestream.com/autenticatvmux/index.m3u8
