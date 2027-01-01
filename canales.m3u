@@ -71,7 +71,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
 https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/AVIREWINDS_NEW.png" group-title="🎬 PELÍCULAS Y SERIES",AVI REWINDS
 http://45.70.201.81:8000/play/a010/index.m3u8
-#EXTINF:-1 tvg-id="AVI.us@SD" tvg-name="AVI" tvg-logo="https://zplay.cl/LogosV2/AVI_NEW.png" group-title="🎬 PELÍCULAS Y SERIES",AVI
+#EXTINF:-1 tvg-id="AVI.us@SD" tvg-name="AVI" tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/AVI_NEW.png" group-title="🎬 PELÍCULAS Y SERIES",AVI
 http://190.60.41.52:25000/play/a05j/index.m3u8
 
 # ✨ ENTRETENIMIENTO
