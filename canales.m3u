@@ -55,6 +55,8 @@ https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
 https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Marrug25/mi-lista-iptv/main/65e5b81671634.png" group-title="🇦🇷 ARGENTINA",CARAS TV
 https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/net-tv-ar.png" group-title="✨ ENTRETENIMIENTO",NET
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 
 # 🎬 PELÍCULAS Y SERIES
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/axn-es.png" group-title="🎬 PELÍCULAS Y SERIES",AXN
@@ -93,8 +95,6 @@ https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CFASHIONTV_
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/el-gourmet-ar.png" group-title="✨ ENTRETENIMIENTO",GOURMET
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/net-tv-ar.png" group-title="✨ ENTRETENIMIENTO",NET
-https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 
 # 🌎 INTERNACIONALES
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="🌎 INTERNACIONALES",TV GLOBO BRASIL
